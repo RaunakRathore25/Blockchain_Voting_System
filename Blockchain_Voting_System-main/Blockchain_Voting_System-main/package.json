@@ -1,0 +1,28 @@
+{
+  "name": "blockchain-voting-system",
+  "version": "1.0.0",
+  "description": "Blockchain-Based Voting System - Capstone Project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "deploy-contract": "cd scripts && node deploy-contract.js",
+    "seed": "cd scripts && node seed-data.js"
+  },
+  "keywords": [
+    "blockchain",
+    "voting",
+    "ethereum",
+    "mern"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "mongoose": "^8.19.3"
+  }
+}
